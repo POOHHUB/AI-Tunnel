@@ -1,0 +1,26 @@
+﻿{
+  "version": "4.1-new",
+  "workspace": "CHANGE_ME",
+  "scope": {
+    "mode": "workspace",
+    "allowedPaths": [],
+    "allowFullComputer": false
+  },
+  "permissions": {
+    "fileAccess": "ask",
+    "terminalAccess": "ask",
+    "destructiveActions": "ask",
+    "sessionApproval": false,
+    "alwaysAllow": false
+  },
+  "features": {
+    "files": true,
+    "terminal": true,
+    "extended": true,
+    "stitch": true
+  },
+  "network": {
+    "healthHost": "127.0.0.1",
+    "healthPort": 18021
+  }
+}
